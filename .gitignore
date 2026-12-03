@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+backend/venv/
+
+# Node.js
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# VS Code and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
